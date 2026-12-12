@@ -1,0 +1,1 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {normalize,names} from './engine.mjs';test('ten modules',()=>assert.equal(names.length,10));test('output whitespace normalization',()=>assert.equal(normalize(' 1\n 2 '),'1 2'));
